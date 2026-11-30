@@ -6,6 +6,10 @@ follows TR 38.901 (scenarios, propagation, calibration), TS 38.211/212/214
 (numerology, MCS/TBS, CSI) and ITU-R M.2412 (KPIs).
 
 - **Design:** [`docs/module-plan.md`](docs/module-plan.md)
+- **Uplink (design only, not implemented):** a PUSCH LLS and an uplink SLS
+  that reuse the downlink pair, validated against TR 37.910 Dense Urban A
+  (2x32 SU-MIMO: 7.31 / 0.37 bit/s/Hz); see
+  [`docs/uplink-plan.md`](docs/uplink-plan.md).
 - **Phase 1 (large-scale geometry):** done, see
   [`docs/calibration-p1.md`](docs/calibration-p1.md).
 - **Phase 2 (TR 38.901 fast fading):** LSPs, clusters and rays, multipath
